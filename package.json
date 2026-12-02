@@ -1,0 +1,27 @@
+{
+  "name": "armorcode-findings-demo",
+  "version": "1.0.0",
+  "description": "Intentionally vulnerable deps for ArmorCode <> GitHub integration testing",
+  "main": "src/sqli.js",
+  "scripts": {
+    "start": "node src/sqli.js",
+    "test": "echo \"no tests\" && exit 0"
+  },
+  "dependencies": {
+    "lodash": "4.17.15",
+    "axios": "0.21.0",
+    "minimist": "1.2.5",
+    "express": "4.16.0",
+    "jsonwebtoken": "8.5.0",
+    "handlebars": "4.0.11",
+    "mysql": "2.17.1",
+    "debug": "2.6.8",
+    "qs": "6.5.2",
+    "ws": "7.4.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GitRegression/armorcode-findings-demo.git"
+  },
+  "license": "MIT"
+}
